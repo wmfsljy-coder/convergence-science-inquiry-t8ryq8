@@ -71,7 +71,7 @@
           <div class="story"><div class="who">🧑‍🔬</div><div class="say"><span class="name">부장</span>“진짜 건물로는 실험할 수 없으니 상자 모형 A와 B를 만들자. 가설은 ‘바닥 아래가 비어 있으면(필로티) 방이 더 빨리 식는다’. 두 모형에서 <b>바닥 아래 공간만</b> 다르게 하고 나머지는 같게 해야 공정한 비교야.”</div></div>
           <figure class="hero-art"><img src="img/piloti-villa.webp" alt="눈 내리는 밤의 4층 빌라를 땅째 블록으로 잘라 낸 모형. 1층은 벽 없이 기둥만 서 있는 주차장이고 찬 바람이 그 아래를 지나간다. 앞벽을 떼어 낸 2·3·4층 방에는 불이 켜져 있고, 2층 방 바닥 바로 아래는 바깥 공기다." width="900" height="900" loading="lazy"><figcaption><b>필로티 빌라 2층 바닥 아래에는 방이 아니라 바깥 공기가 있습니다</b> 필로티 건물은 1층을 벽 없이 기둥만 세워 주차장으로 씁니다. 그래서 2층 방은 바닥 아래가 데워진 방이 아니라 겨울바람이 드나드는 빈 공간입니다. 이 차이가 정말 방을 더 빨리 식게 하는지는 진짜 건물 대신 상자 모형으로 따져 보게 됩니다.</figcaption></figure>
           <div class="stage-card">
-            <div class="canvas-wrap" style="background:#e4eaf1"><canvas id="c-md" width="900" height="620"></canvas></div>
+            <div class="canvas-wrap" style="background:#e4eaf1" data-kind-pos="tl"><canvas id="c-md" width="900" height="620"></canvas></div>
             <div class="controls" id="md-ctrl"></div>
             <div class="toggle-row" style="margin:0 20px 14px;"><button class="btn primary" id="md-run" type="button">❄️ 밤새 식혀 보기 (12시간)</button> <button class="btn" id="md-anim" type="button">⏸ 눈·바람 멈추기</button></div>
             <div class="info-card" id="md-info"></div>
@@ -90,6 +90,14 @@
           <div class="stage-card" style="padding:6px 0 4px;margin-top:16px"><div id="wk1"></div></div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+      <ul>
+      <li><b>모형의</b> 하루 실내 기온 기록은 매끈한 곡선에 튀는 값 두 개를 일부러 넣어 만든 가상의 자료이고, 함께 그린 바깥 기온 곡선도 실제 기상청 기록이 아니라 수업용으로 만든 값입니다. <b>실제</b> 기록계 자료에서는 튀는 값이 기계의 오작동 때문인지, 창문을 연 순간처럼 실제로 일어난 일 때문인지 가리기 어려워서, 기준만으로 지우기 전에 기록할 때의 상황을 함께 확인합니다.</li>
+      <li><b>모형에서는</b> 두 상자 속 온도가 바깥 기온(−3 ℃)을 향해 한 가지 식에 따라 식고, 상자에 따라 식는 빠르기만 달라집니다. <b>실제</b> 건물에서는 바람의 세기, 햇빛, 난방, 옆집과 맞닿은 벽, 바닥 단열재의 두께 같은 여러 요인이 함께 작용합니다.</li>
+      <li><b>상자 모형은</b> 실제 건물보다 훨씬 작습니다. <b>실제로</b> 작은 물체는 부피에 비해 겉넓이가 넓어 더 빨리 식기 때문에, 모형에서 얻은 온도 차이를 그대로 실제 건물의 값으로 옮길 수는 없습니다.</li>
+      </ul>
+      <p class="gap-src"><b>자료 출처</b> · 그림의 수치는 수업용으로 정한 값입니다. 이 소단원에는 실제 자료 카드가 없습니다. 바탕: 2022 개정 교육과정 융합과학 탐구 교과서.</p>
+      </details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다.</p>
     </section>
 
@@ -116,7 +124,7 @@
           <div class="story"><div class="who">🧑‍🏫</div><div class="say"><span class="name">선생님</span>“MBL로 데이터를 모으는 과정을 순서대로 떠올려 보고, 측정 간격을 정해 봅시다. 낙하는 1.5초뿐이라 간격이 너무 길면 그래프에 점이 몇 개 안 찍혀요. 속도 변화를 제대로 보려면 낙하 동안 <b>30개 이상</b>의 점이 필요해요. 대신 너무 촘촘하면 위치 차이로 계산하는 속도의 잡음이 커지고 데이터만 쓸데없이 많아져요(1초에 50번 이하).”</div></div>
           <div class="stage-card"><div id="s2-order"></div></div>
           <div class="stage-card" style="margin-top:14px">
-            <div class="canvas-wrap studio"><canvas id="c-rate" width="900" height="240"></canvas></div>
+            <div class="canvas-wrap studio" data-kind-pos="tl"><canvas id="c-rate" width="900" height="240"></canvas></div>
             <div class="controls">
               <div class="ctrl-group" style="flex:1 1 100%">
                 <div class="ctrl-label">1초에 측정하는 횟수<span class="val" id="rt-v-val">5번</span></div>
@@ -138,7 +146,7 @@
         <section class="scene" data-title="그래프로 종단 속도 찾기">
           <div class="story"><div class="who">🧑‍🎓</div><div class="say"><span class="name">하린</span>“모은 데이터를 그려 보자. 위치-시간 그래프, 속도-시간 그래프, 막대 차트 가운데 종단 속도가 가장 잘 보이는 건 뭘까? 필터를 몇 장 겹쳐야 종단 속도가 <b>2 m/s</b>가 될까?”</div></div>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="c-fall" width="900" height="300"></canvas></div>
+            <div class="canvas-wrap studio" data-kind-pos="br"><canvas id="c-fall" width="900" height="300"></canvas></div>
             <div class="controls">
               <div class="ctrl-group">
                 <div class="ctrl-label">그림의 종류</div>
@@ -166,6 +174,14 @@
           <div class="stage-card" style="padding:6px 0 4px;margin-top:16px"><div id="wk2"></div></div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+      <ul>
+      <li><b>모형에서는</b> 공기 저항이 속력의 제곱에 비례한다고 두고, 필터를 겹친 장수에 따라 종단 속도가 정해지게 했습니다. <b>실제</b> 필터는 떨어지면서 흔들리거나 기울고, 공기의 흐름에 따라 같은 필터라도 종단 속도가 조금씩 달라집니다.</li>
+      <li><b>모형에서는</b> 1초에 재는 횟수가 정해진 값을 넘으면 기록의 잡음이 갑자기 커지도록 정해 두었습니다. <b>실제로</b> 위치를 아주 짧은 간격으로 재서 속력을 계산하면 작은 거리 오차가 크게 부풀려지는 경향이 있지만, 그 정도는 센서의 종류와 성능에 따라 다릅니다.</li>
+      <li><b>모형의 낙하대 그림에서는</b> 같은 시간 간격마다 필터가 지나온 자리를 겹쳐 그렸습니다. <b>실제</b> 동작 감지 센서는 필터까지의 거리를 재고, 속력은 그 거리 기록으로 계산해 얻습니다.</li>
+      </ul>
+      <p class="gap-src"><b>자료 출처</b> · 그림의 수치는 수업용으로 정한 값입니다. 이 소단원에는 실제 자료 카드가 없습니다. 바탕: 2022 개정 교육과정 융합과학 탐구 교과서.</p>
+      </details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다.</p>
     </section>
 
@@ -241,6 +257,14 @@
           <div class="stage-card" style="padding:6px 0 4px;margin-top:16px"><div id="wk3"></div></div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+      <ul>
+      <li><b>모형에서는</b> 장소마다 자기장의 참값과 흩어진 정도를 정해 두고, 잴 때마다의 값을 무작위로 만들었습니다. <b>실제</b> 지구 자기장의 세기는 우리나라에서 약 50 μT 안팎이고, 건물 안에서는 철근·전선·전자 기기 때문에 같은 방 안에서도 자리에 따라 값이 크게 달라집니다.</li>
+      <li><b>모형에서는</b> 오차 막대를 ‘평균 ± 표준 오차의 2배’로 그리고, 막대가 겹치는지로 차이를 판단합니다. <b>실제</b> 연구에서는 막대가 조금 겹쳐도 차이가 의미 있을 수 있어서, 겹침만 보지 않고 통계 검정을 함께 씁니다.</li>
+      <li><b>모형에서는</b> 모든 측정을 같은 센서로 한다고 둡니다. <b>실제</b> 스마트폰의 지자기 센서는 기기마다 영점이 다르고 자석이 든 케이스 같은 주변 물건의 영향도 받아서, 같은 곳에서도 기기끼리 값이 다를 수 있습니다.</li>
+      </ul>
+      <p class="gap-src"><b>자료 출처</b> · 장소별 측정값은 수업용으로 정한 값입니다. 이 소단원의 실제 자료 카드: 세계 자기장 모형 WMM2025(미국 NOAA NCEI · 영국 지질조사국) — 학교 근처(북위 35.13°, 동경 128.70°) 해발 0 m 값. 실제 학교 안에서는 철근·전선·컴퓨터 때문에 값이 달라질 수 있습니다.</p>
+      </details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다.</p>
     </section>
 
@@ -266,7 +290,7 @@
         <section class="scene" data-title="안쪽 예측, 바깥 예측">
           <div class="story"><div class="who">🧑‍🏫</div><div class="say"><span class="name">선생님</span>“데이터 <b>범위 안</b>의 빈 곳을 예측하는 것이 <b>내삽</b>, <b>범위 밖</b>을 예측하는 것이 <b>외삽</b>이에요. 두 방법에서 불확실성(음영)이 어떻게 다른지, 측정 오차를 바꿔 가며 보세요.”</div></div>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="c5" width="900" height="320"></canvas></div>
+            <div class="canvas-wrap studio" data-kind-pos="tl"><canvas id="c5" width="900" height="320"></canvas></div>
             <div class="controls">
               <div class="ctrl-group">
                 <div class="ctrl-label">예측 방법</div>
@@ -317,6 +341,14 @@
           <div class="stage-card" style="padding:6px 0 4px;margin-top:16px"><div id="wk4"></div></div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+      <ul>
+      <li><b>내삽·외삽 모형의</b> 측정점은 곡선과 직선을 섞어 만든 가상의 자료이고, 예측 범위(불확실성 띠)도 정해진 규칙에 따라 넓어집니다. <b>실제</b> 연구에서는 불확실성을 측정 오차와 고른 모형의 모양을 함께 따져 계산합니다.</li>
+      <li><b>선크림 모형에서는</b> 바른 양에 따른 차단율을 식 하나로 정해 두었습니다. <b>실제로</b> 사람이 얇게 바르면 고르게 펴지지 않는 곳이 생겨 차단 효과가 식으로 계산한 값과 달라질 수 있고, 땀이나 물에 씻기면 효과가 줄어듭니다.</li>
+      <li><b>모형에서는</b> 자외선을 한 가지로만 다룹니다. <b>실제</b> 차단 지수(SPF)는 주로 자외선 B를 막는 정도를 나타내고, 자외선 A를 막는 정도는 PA 등급처럼 따로 표시합니다.</li>
+      </ul>
+      <p class="gap-src"><b>자료 출처</b> · 그림의 수치는 수업용으로 정한 값입니다(차단 지수를 피부 1 cm²에 2.0 mg을 발라 잰다는 기준은 국제 표준 ISO 24444를 따른 것). 이 소단원에는 실제 자료 카드가 없습니다. 바탕: 2022 개정 교육과정 융합과학 탐구 교과서.</p>
+      </details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다.</p>
     </section>
 
@@ -363,32 +395,32 @@
 </div>
 
 <button class="theme-toggle" id="themeToggle">라이트 모드</button>
-<script src="../assets/theme.js?v=c3418585"></script>
+<script src="../assets/theme.js?v=b0f7ed73"></script>
 <script src="../assets/scope.js?v=cecf172a"></script>
 <script src="../assets/kit.js?v=94e3bd47"></script>
 <script src="../assets/story.js?v=cd80882e"></script>
 <script src="../assets/quiz.js?v=d1e13494"></script>
-<script src="../assets/lab.js?v=5ab4e410"></script>
+<script src="../assets/lab.js?v=8e2a04e0"></script>
 <script src="../assets/share-config.js?v=cfc4ac5c"></script>
 <script src="../assets/share.js?v=8ebc37fa"></script>
 <script src="../assets/account.js?v=435378ac"></script>
-<script src="episodes.js"></script>
-<script src="worked.js"></script>
-<script src="handoff.js"></script>
-<script src="quiz-items.js"></script>
+<script src="episodes.js?v=454ef176"></script>
+<script src="worked.js?v=6d9e06c5"></script>
+<script src="handoff.js?v=65016f7b"></script>
+<script src="quiz-items.js?v=ed1901e5"></script>
 <script src="../assets/review.js?v=c07fe051"></script>
 <script src="../assets/peer.js?v=b6f0b008"></script>
 <script src="../assets/qboard.js?v=b3bb8d32"></script>
-<script src="lab-cases.js"></script>
+<script src="lab-cases.js?v=2ce4752c"></script>
 <script src="../assets/inquiry.js?v=405fc23c"></script>
-<script src="inquiry-items.js"></script>
+<script src="inquiry-items.js?v=f56577a4"></script>
 <script src="../assets/link.js?v=48d3d217"></script>
-<script src="scale-items.js"></script>
-<script src="data/wmm-school.js"></script>
-<script src="real-cases.js"></script>
+<script src="scale-items.js?v=e3ffd4dc"></script>
+<script src="data/wmm-school.js?v=94a91eeb"></script>
+<script src="real-cases.js?v=693d9cd8"></script>
 <script src="../assets/precheck.js?v=6e00687c"></script>
-<script src="precheck-items.js"></script>
-<script src="try-items.js"></script>
+<script src="precheck-items.js?v=8f8ebb36"></script>
+<script src="try-items.js?v=1e8f4624"></script>
 <script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
 </body>
 </html>

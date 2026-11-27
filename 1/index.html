@@ -79,7 +79,7 @@
         <section class="scene" data-title="스마트 도시 — 데이터로 신호등 맞추기">
           <div class="story"><div class="who">🏙️</div><div class="say"><span class="name">시청 스마트 도시과 주무관</span>“융합은 지금도 도시 문제를 풀고 있어요. 교차로 센서가 모은 교통 데이터(공학), 사람들의 이동 습관(사회과학), 대기 시간 계산(수학)을 엮어 신호를 정합니다. 남북 방향에는 1분에 30대, 동서 방향에는 15대가 와요. 한 주기 90초 가운데 남북 초록불을 몇 초로 하면 운전자 전체의 평균 대기 시간이 가장 짧을까요?”</div></div>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="c-sig" width="900" height="300"></canvas></div>
+            <div class="canvas-wrap studio" data-kind="model calc"><canvas id="c-sig" width="900" height="300"></canvas></div>
             <div class="sim-side">
               <div class="readout" id="sig-read"></div>
               <div style="display:grid;gap:14px">
@@ -106,6 +106,14 @@
           <div class="stage-card" style="padding:6px 0 4px;margin-top:16px"><div id="wk1"></div></div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+      <ul>
+      <li><b>모형에서는</b> 필름 위 반점의 간격은 나선의 피치(한 바퀴 길이)로, X 자의 기울기는 피치와 지름으로 바로 정해지는 단순한 규칙으로 그렸습니다. <b>실제</b> X선 회절 사진은 나선 속 수많은 원자에서 흩어진 X선이 겹쳐 생긴 무늬라서, 반점의 밝기나 일부 층선이 흐려지는 세부까지 해석하려면 훨씬 복잡한 계산이 필요합니다.</li>
+      <li><b>모형의</b> 이중 나선은 한 가지 치수로만 맞추게 되어 있습니다. <b>실제</b> DNA는 물기가 얼마나 있느냐에 따라 모양이 조금 달라져(A형·B형 등) X선 무늬도 달라지고, 이야기 속 사진은 물기가 많은 상태(B형)의 DNA를 찍은 것입니다.</li>
+      <li><b>모형의 교차로에서는</b> 두 방향에서 차가 늘 일정한 빠르기로 들어오고, 평균 대기 시간을 식 하나로 계산합니다. 화면 속 차 한 대는 실제 차 5대, 화면 1초는 실제 6초를 나타냅니다. <b>실제</b> 교차로에는 차가 몰려왔다 끊기기를 되풀이하고, 좌회전·보행자 신호와 이웃 교차로 신호와의 연결도 함께 따져야 합니다.</li>
+      </ul>
+      <p class="gap-src"><b>자료 출처</b> · 그림의 수치는 수업용으로 단순하게 정한 값입니다. 바탕 자료: 로절린드 프랭클린 연구실의 DNA X선 회절 사진(1952), 왓슨과 크릭의 DNA 이중 나선 논문(1953), 2022 개정 교육과정 융합과학 탐구 교과서.</p>
+      </details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다.</p>
     </section>
 
@@ -137,7 +145,7 @@
         <section class="scene" data-title="사회학자의 설문 — 누구에게 물을까">
           <div class="story"><div class="who">👩‍🏫</div><div class="say"><span class="name">윤 교수</span>“마을 주민은 10~20대 30%, 30~50대 45%, 60대 이상 25%예요. 연령대마다 ‘해변 플라스틱 규제’ 찬성률이 달라서, 누구에게 묻느냐에 따라 결과가 바뀝니다. 학교 앞에서만 물으면 10~20대가 90%가 되어 버려요. 마을 전체의 생각을 제대로 알아낼 표본을 짜 주세요.”</div></div>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="c-sv" width="900" height="300"></canvas></div>
+            <div class="canvas-wrap studio" data-kind="model calc"><canvas id="c-sv" width="900" height="300"></canvas></div>
             <div class="controls">
               <div class="ctrl-group">
                 <div class="ctrl-label">표본 속 10~20대<span class="val" id="sv-y-val">90%</span></div>
@@ -156,7 +164,7 @@
         <section class="scene" data-title="미술가의 데이터 조각 — 숫자를 형태로">
           <div class="story"><div class="who">👩‍🎨</div><div class="say"><span class="name">설치 미술가 바다</span>“한 박사님 자료를 작품으로 만들고 싶어요. 해변 다섯 곳의 미세 플라스틱 양이 1부터 1,000까지 1,000배나 차이 나요. 기둥 높이로 나타낼 건데, 전시장 천장이 3 m이고 가장 작은 기둥도 관객 눈에 보이려면 30 cm는 넘어야 해요. 차이가 느껴지도록 가장 큰 기둥은 1 m 이상이었으면 하고요.”</div></div>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="c-art" width="900" height="300"></canvas></div>
+            <div class="canvas-wrap studio" data-kind="calc"><canvas id="c-art" width="900" height="300"></canvas></div>
             <div class="controls">
               <div class="ctrl-group">
                 <div class="ctrl-label">높이 눈금</div>
@@ -183,6 +191,14 @@
           <div class="stage-card" style="padding:6px 0 4px;margin-top:16px"><div id="wk2"></div></div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+      <ul>
+      <li><b>모형에서는</b> 마을 사람을 세 연령대로만 나누고, 연령대마다 찬성률이 하나로 정해져 있다고 둡니다. <b>실제</b> 설문에서는 같은 연령대 안에서도 생각이 다르고, 성별·사는 곳·직업도 결과에 영향을 주며, 질문을 묻는 방식과 응답하지 않은 사람 때문에도 결과가 달라집니다.</li>
+      <li><b>모형에서는</b> 표본의 연령대 비율만 맞추면 설문 결과가 정해진 값으로 나옵니다. <b>실제로는</b> 비율을 맞춰 뽑아도 누가 뽑히느냐에 따라 우연한 차이가 생기고, 그 차이는 표본이 작을수록 커집니다.</li>
+      <li><b>모형의 데이터 조각에서는</b> 수업용으로 정한 다섯 값을 기둥의 높이 하나로만 나타냅니다. <b>실제</b> 데이터 미술은 색·소리·재료처럼 여러 방법으로 데이터를 표현하고, 로그 눈금을 쓰면 큰 차이가 작아 보이므로 보는 사람이 눈금을 알 수 있게 밝혀 두어야 합니다.</li>
+      </ul>
+      <p class="gap-src"><b>자료 출처</b> · 그림의 수치는 수업용으로 정한 값입니다. 이 소단원에는 실제 자료 카드가 없습니다. 바탕: 2022 개정 교육과정 융합과학 탐구 교과서.</p>
+      </details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다.</p>
     </section>
 
@@ -208,7 +224,7 @@
         <section class="scene" data-title="원자료에서 가공된 데이터로">
           <div class="story"><div class="who">👨‍⚕️</div><div class="say"><span class="name">제멜바이스</span>“병원 장부에는 해마다 출산 수와 사망자 수가 적혀 있소. 이 <b>원자료</b>를 그대로 비교하면 안 되오. 병동마다 출산 수가 다르니 <b>출산 100건당 사망률</b>로 <b>가공</b>해야 공정하게 비교할 수 있소.”</div></div>
           <div class="stage-card">
-            <div class="canvas-wrap studio"><canvas id="c-sw" width="900" height="300"></canvas></div>
+            <div class="canvas-wrap studio" data-kind="obs calc"><canvas id="c-sw" width="900" height="300"></canvas></div>
             <div class="controls">
               <div class="ctrl-group">
                 <div class="ctrl-label">연도</div>
@@ -258,6 +274,14 @@
           <div class="stage-card" style="padding:6px 0 4px;margin-top:16px"><div id="wk3"></div></div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+      <ul>
+      <li><b>원자료 그림에서는</b> 1846년과 1848년 두 해만 견주어 봅니다. <b>실제</b> 제멜바이스의 표에는 1833~1858년의 자료가 있고, 해마다 사망률이 크게 오르내려서 한두 해만 보고 결론을 내리기는 어렵습니다.</li>
+      <li><b>그림의</b> 병원 배치와 장부 모습은 이해를 돕기 위해 꾸민 것입니다. <b>실제</b> 장부의 숫자는 한 해 동안의 출산 수와 사망 수를 모아 적은 값이라, 그 안에서 달마다 어떻게 달랐는지는 이 그림에 나타나지 않습니다.</li>
+      <li><b>측정 횟수 모형에서는</b> 잴 때마다 생기는 오차가 종 모양(정규 분포)으로 고르게 흩어지고, 한쪽으로 치우친 오차가 없다고 둡니다. <b>실제</b> 측정에서 저울의 영점이 틀어진 것처럼 늘 한쪽으로 치우치는 오차(계통 오차)가 있으면, 아무리 여러 번 재어 평균을 내도 참값에 다가가지 않습니다.</li>
+      </ul>
+      <p class="gap-src"><b>자료 출처</b> · 1846·1848년 병동 숫자는 실제 기록입니다: 이그나츠 제멜바이스(1861) 『산욕열의 원인, 개념, 예방』의 표 — 빈 종합병원 산과 제1병동(의사·의대생)과 제2병동(조산사)의 해마다 출산 수와 산욕열 사망 수, 1833~1858(위키백과에 옮겨 적힌 값). 측정 횟수 그림의 수치는 수업용으로 정한 값입니다. 이 소단원의 실제 자료 카드: 위 제멜바이스의 표, 기상청 날씨누리 과거 관측 일별 자료 — 창원(155)·대구(143) 2026년 날마다 최고 기온.</p>
+      </details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다.</p>
     </section>
 
@@ -283,7 +307,7 @@
           <div class="story"><div class="who">👷</div><div class="say"><span class="name">팀장</span>“바람이 불면 건물이 <b>1초에 2번(2 Hz)</b> 흔들려요. 가속도 센서가 1초에 몇 번 재야 이 흔들림을 제대로 기록할까요? 너무 드물게 재면 엉뚱한 흔들림으로 기록되고, 너무 자주 재면 데이터가 쓸데없이 많아져 배터리와 저장 공간을 잡아먹어요.”</div></div>
           <figure class="hero-art"><img src="img/sensor-apartment.webp" alt="오래된 10층 아파트가 선 도시 한 구역을 땅째 블록처럼 잘라 낸 모형. 옥상에 주황 불빛이 켜진 작은 센서 상자가 있고, 바깥벽 중간에도 센서가 붙어 있으며, 건물 아래 데이터 상자에서 무선 신호가 나간다. 앞면 단면에 흙과 자갈층이 보이고, 왼쪽에서 나뭇잎이 바람에 날린다." width="900" height="900" loading="lazy"><figcaption><b>튼튼한 아파트도 바람이 불면 늘 조금씩 흔들리고 있습니다</b> 높은 건물은 바람을 받으면 정해진 빠르기로 아주 작게 흔들리는데, 그 폭이 너무 작아 안에 사는 사람은 대개 느끼지 못합니다. 그래서 옥상에 가속도 센서를 달아 흔들림을 숫자로 바꾸고, 그 기록을 인터넷으로 모아 건물의 상태를 살핍니다. 센서가 1초에 몇 번 재야 흔들림을 제대로 담을 수 있는지는 아래 모형에서 직접 정해 보세요.</figcaption></figure>
           <div class="stage-card">
-            <div class="canvas-wrap" style="background:#e4eaf1"><canvas id="c-fs" width="900" height="640"></canvas></div>
+            <div class="canvas-wrap" style="background:#e4eaf1" data-kind-pos="tl"><canvas id="c-fs" width="900" height="640"></canvas></div>
             <div class="sim-side">
               <div class="readout" id="fs-read"></div>
               <div style="display:grid;gap:14px">
@@ -333,6 +357,14 @@
           <div class="stage-card" style="padding:6px 0 4px;margin-top:16px"><div id="wk4"></div></div>
         </section>
       </div>
+      <details class="model-gap"><summary>🔍 이 모형이 실제와 다른 점</summary>
+      <ul>
+      <li><b>모형에서는</b> 아파트가 한 가지 진동수로만 매끈하게 흔들리고, 꼭대기의 흔들림 폭을 아주 크게 과장해 그렸습니다. <b>실제</b> 건물은 여러 진동수가 섞여 흔들리고, 바람의 세기도 계속 바뀌어 기록에 잡음이 섞이며, 흔들림 폭은 사람이 느끼기 어려울 만큼 작은 경우가 많습니다.</li>
+      <li><b>모형에서는</b> 1초에 몇 번 재는지만 정하면 기록이 정해집니다. <b>실제</b> 센서 장치는 겹침 현상을 막기 위해 재기 전에 너무 빠른 떨림을 걸러 내는 장치(필터)를 함께 쓰고, 보통 흔들림보다 훨씬 자주 잽니다.</li>
+      <li><b>모형에서는</b> 정상 건물과 위험한 건물의 기울기가 각각 종 모양 분포를 따른다고 정해 두고, 문턱값 하나로 경보를 가릅니다. <b>실제</b> 안전 감시 시스템은 기온·바람에 따른 변화, 시간에 따른 추세, 여러 센서의 값을 함께 보고 판단하며, 마지막 판단에는 사람의 점검이 들어갑니다.</li>
+      </ul>
+      <p class="gap-src"><b>자료 출처</b> · 그림의 수치는 수업용으로 정한 값입니다. 이 소단원에는 실제 자료 카드가 없습니다. 바탕: 2022 개정 교육과정 융합과학 탐구 교과서.</p>
+      </details>
       <p class="teacher-note">교사용: 주소 끝에 <a href="?open=1">?open=1</a>을 붙이면 교사 미리 보기로 열립니다.</p>
     </section>
 
@@ -380,32 +412,32 @@
 </div>
 
 <button class="theme-toggle" id="themeToggle">라이트 모드</button>
-<script src="../assets/theme.js?v=c3418585"></script>
+<script src="../assets/theme.js?v=b0f7ed73"></script>
 <script src="../assets/scope.js?v=cecf172a"></script>
 <script src="../assets/kit.js?v=94e3bd47"></script>
 <script src="../assets/story.js?v=cd80882e"></script>
 <script src="../assets/quiz.js?v=d1e13494"></script>
-<script src="../assets/lab.js?v=5ab4e410"></script>
+<script src="../assets/lab.js?v=8e2a04e0"></script>
 <script src="../assets/share-config.js?v=cfc4ac5c"></script>
 <script src="../assets/share.js?v=8ebc37fa"></script>
 <script src="../assets/account.js?v=435378ac"></script>
-<script src="episodes.js"></script>
-<script src="worked.js"></script>
-<script src="handoff.js"></script>
-<script src="quiz-items.js"></script>
+<script src="episodes.js?v=77ce68c4"></script>
+<script src="worked.js?v=bb384304"></script>
+<script src="handoff.js?v=a289dd6f"></script>
+<script src="quiz-items.js?v=649f06ff"></script>
 <script src="../assets/review.js?v=c07fe051"></script>
 <script src="../assets/peer.js?v=b6f0b008"></script>
 <script src="../assets/qboard.js?v=b3bb8d32"></script>
-<script src="lab-cases.js"></script>
+<script src="lab-cases.js?v=0a1e4119"></script>
 <script src="../assets/link.js?v=48d3d217"></script>
-<script src="scale-items.js"></script>
-<script src="data/semmelweis.js"></script>
-<script src="data/cw155.js"></script>
-<script src="data/cw-dg-2026.js"></script>
-<script src="real-cases.js"></script>
+<script src="scale-items.js?v=10f3a07f"></script>
+<script src="data/semmelweis.js?v=2940ad2f"></script>
+<script src="data/cw155.js?v=03f6a79b"></script>
+<script src="data/cw-dg-2026.js?v=56af71e1"></script>
+<script src="real-cases.js?v=6e57fc5b"></script>
 <script src="../assets/precheck.js?v=6e00687c"></script>
-<script src="precheck-items.js"></script>
-<script src="try-items.js"></script>
+<script src="precheck-items.js?v=96b8fb1a"></script>
+<script src="try-items.js?v=463f3f1f"></script>
 <script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
 </body>
 </html>
