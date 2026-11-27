@@ -49,6 +49,7 @@
 
         <section class="scene" data-title="무늬 읽기 — 나선의 치수 맞추기">
           <div class="story"><div class="who">🧑‍🔬</div><div class="say"><span class="name">선배</span>“나선 모양의 분자에 X선을 쏘면 X 자 무늬가 생겨. 무늬의 <b>가로줄(층선) 간격</b>은 나선이 한 바퀴 도는 길이(피치)가 길수록 좁아지고, <b>X의 벌어진 각</b>은 피치와 지름의 비(나선이 감긴 기울기)에 따라 달라져. 모형 나선의 치수를 바꿔 사진 51번의 무늬(점선)와 겹치게 만들어 봐.”</div></div>
+          <div class="pv" data-key="p1-2"><p class="pv-q">나선의 피치(한 바퀴 길이)를 2배로 늘리면, 무늬의 층선 간격은 어떻게 될까요?</p><button class="pv-o" data-why="실제 구조가 커지면 무늬도 커질 것 같지만, 회절 무늬의 간격은 실제 구조의 간격과 거꾸로 됩니다. 구조의 간격이 넓을수록 무늬의 간격은 좁아집니다.">나선이 길어진 만큼 층선 간격도 2배로 넓어진다</button><button class="pv-o" data-ok>절반으로 좁아진다</button><button class="pv-o" data-why="피치는 X의 각에도 영향을 주지만, 층선 간격을 정하는 것도 피치입니다. 나선이 한 바퀴 도는 길이마다 같은 구조가 되풀이되고, 그 되풀이 간격이 층선 간격에 나타납니다.">피치는 X의 벌어진 각만 바꾸고 층선 간격은 그대로다</button><p class="pv-a">회절 무늬의 간격은 실제 구조가 되풀이되는 간격에 반비례합니다. 그래서 층선 간격을 재면 나선이 한 바퀴 도는 길이를 거꾸로 계산해 낼 수 있습니다. 눈으로 볼 수 없는 분자의 치수를 알아낸 <b>X선 회절</b>의 원리입니다.</p></div>
           <div class="stage-card">
             <div class="canvas-wrap studio"><canvas id="c-xr" width="900" height="360"></canvas></div>
             <div class="sim-side">
@@ -78,6 +79,7 @@
 
         <section class="scene" data-title="스마트 도시 — 데이터로 신호등 맞추기">
           <div class="story"><div class="who">🏙️</div><div class="say"><span class="name">시청 스마트 도시과 주무관</span>“융합은 지금도 도시 문제를 풀고 있어요. 교차로 센서가 모은 교통 데이터(공학), 사람들의 이동 습관(사회과학), 대기 시간 계산(수학)을 엮어 신호를 정합니다. 남북 방향에는 1분에 30대, 동서 방향에는 15대가 와요. 한 주기 90초 가운데 남북 초록불을 몇 초로 하면 운전자 전체의 평균 대기 시간이 가장 짧을까요?”</div></div>
+          <div class="pv" data-key="p1-4"><p class="pv-q">남북 방향 초록불을 10초에서 80초까지 늘려 가면, 운전자 전체의 평균 대기 시간은 어떻게 변할까요?</p><button class="pv-o" data-why="남북 방향은 덜 기다리지만, 그만큼 동서 방향의 빨간불이 길어져 그쪽 차들이 오래 기다립니다. 한쪽을 너무 많이 주면 전체 평균은 다시 늘어납니다.">차가 많은 남북 방향에 초록불을 줄수록 계속 줄어든다</button><button class="pv-o" data-why="주기가 같아도 어느 방향에 초록불을 얼마나 주느냐에 따라 기다리는 차의 수와 시간이 달라집니다. 차가 많은 방향이 오래 기다리면 전체 평균이 커집니다.">한 주기가 90초로 같으니 어떻게 나눠도 평균 대기 시간은 같다</button><button class="pv-o" data-ok>줄어들다가 어느 값을 지나면 다시 늘어난다</button><p class="pv-a">한쪽 초록불을 늘리면 그 방향은 덜 기다리지만 다른 방향은 더 오래 기다립니다. 그래서 전체 평균 대기 시간이 가장 짧아지는 <b>최적값</b>이 그 사이 어딘가에 있고, 교통 데이터와 수학으로 그 값을 찾을 수 있습니다.</p></div>
           <div class="stage-card">
             <div class="canvas-wrap studio" data-kind="model calc"><canvas id="c-sig" width="900" height="300"></canvas></div>
             <div class="sim-side">
@@ -163,6 +165,7 @@
 
         <section class="scene" data-title="미술가의 데이터 조각 — 숫자를 형태로">
           <div class="story"><div class="who">👩‍🎨</div><div class="say"><span class="name">설치 미술가 바다</span>“한 박사님 자료를 작품으로 만들고 싶어요. 해변 다섯 곳의 미세 플라스틱 양이 1부터 1,000까지 1,000배나 차이 나요. 기둥 높이로 나타낼 건데, 전시장 천장이 3 m이고 가장 작은 기둥도 관객 눈에 보이려면 30 cm는 넘어야 해요. 차이가 느껴지도록 가장 큰 기둥은 1 m 이상이었으면 하고요.”</div></div>
+          <div class="pv" data-key="p2-4"><p class="pv-q">‘값에 비례(선형)’ 눈금 그대로 가장 큰 기둥을 2 m에서 3 m로 높이면, 값이 1인 해변의 기둥은 어떻게 될까요?</p><button class="pv-o" data-ok>조금 커지지만 여전히 몇 mm라 거의 보이지 않는다</button><button class="pv-o" data-why="모든 기둥이 같은 길이만큼 높아질 것 같지만, 비례 눈금에서는 모든 기둥이 같은 배율로 커집니다. 가장 큰 기둥이 1.5배가 되면 가장 작은 기둥도 1.5배가 될 뿐이라, 2 mm가 3 mm가 됩니다.">가장 큰 기둥이 높아진 만큼(1 m) 함께 높아져 잘 보이게 된다</button><button class="pv-o" data-why="공간을 넓게 쓰면 다 담길 것 같지만, 비례 눈금에서는 기둥 높이의 비가 값의 비와 같아 늘 1,000배입니다. 가장 큰 기둥을 3 m로 해도 가장 작은 기둥은 그 1,000분의 1인 3 mm입니다.">천장 높이(3 m)까지 다 쓰면 1,000배 차이도 모두 잘 보이게 담긴다</button><p class="pv-a">값에 비례하는 <b>선형 눈금</b>에서는 기둥 높이의 비가 값의 비와 똑같아서, 1,000배 차이는 기둥을 아무리 키워도 1,000배로 남습니다. 그래서 차이가 아주 큰 자료를 한 작품에 담으려면 값을 높이로 바꾸는 다른 규칙이 필요하고, 어떤 규칙(눈금)을 썼는지 보는 사람이 알 수 있게 밝혀 두어야 합니다.</p></div>
           <div class="stage-card">
             <div class="canvas-wrap studio" data-kind="calc"><canvas id="c-art" width="900" height="300"></canvas></div>
             <div class="controls">
@@ -223,6 +226,7 @@
 
         <section class="scene" data-title="원자료에서 가공된 데이터로">
           <div class="story"><div class="who">👨‍⚕️</div><div class="say"><span class="name">제멜바이스</span>“병원 장부에는 해마다 출산 수와 사망자 수가 적혀 있소. 이 <b>원자료</b>를 그대로 비교하면 안 되오. 병동마다 출산 수가 다르니 <b>출산 100건당 사망률</b>로 <b>가공</b>해야 공정하게 비교할 수 있소.”</div></div>
+          <div class="pv" data-key="p3-2"><p class="pv-q">1846년 두 병동을 사망자 수 대신 ‘출산 100건당 사망률’로 바꾸어 보면, 두 병동의 차이는 어떻게 보일까요?</p><button class="pv-o" data-why="출산 수가 다르면 사망자 수를 그대로 견주기 어려운 것은 맞습니다. 하지만 1846년 두 병동은 출산 수가 비슷해서, 비율로 바꾸어도 큰 차이가 그대로 남습니다.">제1병동은 출산이 많아 사망자도 많았을 뿐이라, 비율로 보면 차이가 거의 사라진다</button><button class="pv-o" data-ok>비율로 보아도 제1병동이 여러 배 높다</button><button class="pv-o" data-why="비율로 바꾸면 크기가 다른 집단을 공정하게 견줄 수 있지만, 순서가 뒤집히는 것은 출산 수 차이가 아주 클 때입니다. 1846년 두 병동은 출산 수가 비슷해 순서가 그대로입니다.">비율로 바꾸면 순서가 뒤집혀 제2병동이 더 높다</button><p class="pv-a">사망자 수는 출산 수에 따라 달라지므로, 출산 100건당 사망률처럼 비율로 <b>가공</b>해야 크기가 다른 집단을 공정하게 견줄 수 있습니다. 비율로 보아도 차이가 크게 남는다면, 그 차이는 병동의 크기로는 설명되지 않습니다.</p></div>
           <div class="stage-card">
             <div class="canvas-wrap studio" data-kind="obs calc"><canvas id="c-sw" width="900" height="300"></canvas></div>
             <div class="controls">
@@ -249,6 +253,7 @@
 
         <section class="scene" data-title="몇 번을 재야 믿을까 — 표본 크기">
           <div class="story"><div class="who">🧑‍🔬</div><div class="say"><span class="name">역학 연구자</span>“측정에는 늘 오차가 섞여요. 참값이 20인 양을 오차가 있는 기구로 여러 번 재면서 평균이 어떻게 되는지 보세요. 평균이 참값에서 벗어날 수 있는 정도(표준 오차)는 σ/√n으로 줄어듭니다.”</div></div>
+          <div class="pv" data-key="p3-4"><p class="pv-q">측정 횟수를 4배로 늘리면, 평균이 참값에서 벗어날 수 있는 정도(표준 오차)는 어떻게 될까요?</p><button class="pv-o" data-why="횟수에 비례해 줄 것 같지만, 표준 오차는 횟수의 제곱근(√n)에 반비례합니다. 4배를 재면 √4 = 2이므로 절반으로 줄어듭니다.">4분의 1로 줄어든다</button><button class="pv-o" data-why="한 번 잴 때의 오차(σ)는 그대로지만, 여러 번 잰 값을 평균하면 위아래로 벗어난 오차가 서로 상쇄되어 평균은 참값에 더 가까워집니다.">기구의 오차는 그대로이니 몇 번을 재도 같다</button><button class="pv-o" data-ok>절반으로 줄어든다</button><p class="pv-a"><b>표준 오차</b>는 측정 횟수의 제곱근에 반비례해 줄어듭니다. 그래서 오차를 절반으로 줄이려면 4배를 재야 하고, 횟수를 늘릴수록 줄어드는 폭은 점점 작아집니다. 다만 저울의 영점이 틀어진 것처럼 한쪽으로 치우친 오차는 여러 번 재도 줄지 않습니다.</p></div>
           <div class="stage-card">
             <div class="canvas-wrap studio"><canvas id="c2b" width="900" height="300"></canvas></div>
             <div class="sim-side">
@@ -306,6 +311,7 @@
         <section class="scene" data-title="얼마나 자주 재야 할까 — 표본화">
           <div class="story"><div class="who">👷</div><div class="say"><span class="name">팀장</span>“바람이 불면 건물이 <b>1초에 2번(2 Hz)</b> 흔들려요. 가속도 센서가 1초에 몇 번 재야 이 흔들림을 제대로 기록할까요? 너무 드물게 재면 엉뚱한 흔들림으로 기록되고, 너무 자주 재면 데이터가 쓸데없이 많아져 배터리와 저장 공간을 잡아먹어요.”</div></div>
           <figure class="hero-art"><img src="img/sensor-apartment.webp" alt="오래된 10층 아파트가 선 도시 한 구역을 땅째 블록처럼 잘라 낸 모형. 옥상에 주황 불빛이 켜진 작은 센서 상자가 있고, 바깥벽 중간에도 센서가 붙어 있으며, 건물 아래 데이터 상자에서 무선 신호가 나간다. 앞면 단면에 흙과 자갈층이 보이고, 왼쪽에서 나뭇잎이 바람에 날린다." width="900" height="900" loading="lazy"><figcaption><b>튼튼한 아파트도 바람이 불면 늘 조금씩 흔들리고 있습니다</b> 높은 건물은 바람을 받으면 정해진 빠르기로 아주 작게 흔들리는데, 그 폭이 너무 작아 안에 사는 사람은 대개 느끼지 못합니다. 그래서 옥상에 가속도 센서를 달아 흔들림을 숫자로 바꾸고, 그 기록을 인터넷으로 모아 건물의 상태를 살핍니다. 센서가 1초에 몇 번 재야 흔들림을 제대로 담을 수 있는지는 아래 모형에서 직접 정해 보세요.</figcaption></figure>
+          <div class="pv" data-key="p4-2"><p class="pv-q">건물이 흔들리는 박자와 똑같이 1초에 2번(2 Hz) 재면, 기록은 어떻게 나타날까요?</p><button class="pv-o" data-why="박자를 맞추면 잘 잡힐 것 같지만, 흔들림과 같은 박자로 재면 매번 흔들림의 같은 순간만 찍게 됩니다. 그래서 점들이 모두 같은 높이에 놓입니다.">흔들림과 박자가 같으니 2 Hz 흔들림이 정확히 기록된다</button><button class="pv-o" data-why="재는 횟수가 흔들림과 같다고 흔들림이 빨라 보이지는 않습니다. 매번 같은 순간을 찍으니 오히려 움직임이 없는 것처럼 보입니다.">실제보다 두 배 빠른 흔들림으로 기록된다</button><button class="pv-o" data-ok>건물이 흔들리지 않는 것처럼 평평하게 기록된다</button><p class="pv-a">흔들림과 같은 박자로 재면 늘 같은 순간만 찍혀 흔들림이 사라진 것처럼 보이고, 박자가 조금 어긋나면 실제와 다른 느린 흔들림처럼 보입니다. 이렇게 드물게 재서 실제와 다른 신호로 기록되는 것을 <b>겹침 현상(에일리어싱)</b>이라고 합니다. 그래서 재는 횟수는 기록하려는 흔들림의 빠르기에 맞춰 정해야 합니다.</p></div>
           <div class="stage-card">
             <div class="canvas-wrap" style="background:#e4eaf1" data-kind-pos="tl"><canvas id="c-fs" width="900" height="640"></canvas></div>
             <div class="sim-side">
@@ -412,7 +418,7 @@
 </div>
 
 <button class="theme-toggle" id="themeToggle">라이트 모드</button>
-<script src="../assets/theme.js?v=b0f7ed73"></script>
+<script src="../assets/theme.js?v=f0b96aff"></script>
 <script src="../assets/scope.js?v=cecf172a"></script>
 <script src="../assets/kit.js?v=94e3bd47"></script>
 <script src="../assets/story.js?v=cd80882e"></script>
